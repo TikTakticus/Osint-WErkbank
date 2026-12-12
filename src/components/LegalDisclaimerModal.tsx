@@ -47,7 +47,7 @@ export const LegalDisclaimerModal: React.FC<LegalDisclaimerModalProps> = ({ isOp
               Rechtlicher Hinweis, Datenschutz &amp; Quellen-Attributionen
             </h3>
             <p className="text-slate-400 font-mono text-[11px]">
-              Privates, nicht-kommerzielles Hobby- &amp; Open-Source-Projekt • Copyright © 2026 [DEIN-GITHUB-HANDLE]
+              Privates, nicht-kommerzielles Hobby- &amp; Open-Source-Projekt • Copyright © 2026 TikTakticus
             </p>
           </div>
         </div>
@@ -61,7 +61,7 @@ export const LegalDisclaimerModal: React.FC<LegalDisclaimerModalProps> = ({ isOp
             </div>
             <p className="text-xs text-slate-200">
               Diese Anwendung ist ein privates, nicht-kommerzielles Hobby-, Lern- und Forschungsprojekt von{' '}
-              <strong className="text-white">[DEIN-GITHUB-HANDLE]</strong> (MIT-Lizenz). Sie dient der Demonstration
+              <strong className="text-white">TikTakticus</strong> (MIT-Lizenz). Sie dient der Demonstration
               von Open-Source-Geoinformatik, lokaler Medienforensik und strukturierter Lageanalyse ohne behördliche
               oder kommerzielle Absicht.
             </p>
@@ -144,7 +144,7 @@ export const LegalDisclaimerModal: React.FC<LegalDisclaimerModalProps> = ({ isOp
               <span>URHEBERRECHT, MIT-LIZENZ &amp; HAFTUNGSAUSSCHLUSS</span>
             </div>
             <p>
-              <strong>Copyright © 2026 [DEIN-GITHUB-HANDLE].</strong> Veröffentlicht unter der MIT-Lizenz (siehe{' '}
+              <strong>Copyright © 2026 TikTakticus.</strong> Veröffentlicht unter der MIT-Lizenz (siehe{' '}
               <code className="text-emerald-400">LICENSE</code> im Repository). Die Software wird „wie besehen“ (
               <em>AS IS</em>) ohne jegliche Gewährleistung für Richtigkeit, Aktualität oder Vollständigkeit
               bereitgestellt. Jegliche Haftung für Schäden sowie jede rechtswidrige Nutzung ist ausgeschlossen.
@@ -154,7 +154,7 @@ export const LegalDisclaimerModal: React.FC<LegalDisclaimerModalProps> = ({ isOp
 
         {/* Footer action */}
         <div className="flex items-center justify-between pt-3 border-t border-slate-800 font-mono text-[11px]">
-          <span className="text-slate-400">© 2026 [DEIN-GITHUB-HANDLE] • MIT License</span>
+          <span className="text-slate-400">© 2026 TikTakticus • MIT License</span>
           <button
             onClick={onClose}
             className="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold transition"

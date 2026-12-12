@@ -21,7 +21,7 @@ const MAX_CACHE_ENTRIES = 200;
 export function resolveScienceUserAgent(): string {
   const customUa = process.env.APP_USER_AGENT?.trim();
   if (customUa) return customUa;
-  const repoUrl = process.env.APP_REPO_URL?.trim() || 'https://github.com/OWNER/REPO';
+  const repoUrl = process.env.APP_REPO_URL?.trim() || 'https://github.com/TikTakticus/[EXAKTER-REPO-NAME]';
   return `OSINT-Scientific-Workbench/1.0 (${repoUrl})`;
 }
 

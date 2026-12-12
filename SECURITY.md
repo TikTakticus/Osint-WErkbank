@@ -20,7 +20,7 @@ Dieses Projekt ist ein **privates, nicht-kommerzielles Open-Source-Hobby- und Le
 Falls du eine Sicherheitslücke in diesem Repository entdeckst:
 
 1. Bitte **veröffentliche keine aktiven Exploits** vorab in öffentlichen Foren.
-2. Melde das Problem verantwortungsbewusst über **GitHub Security Advisories** (`https://github.com/OWNER/REPO/security/advisories/new`) oder — bei unkritischen Härtungsvorschlägen — über ein reguläres **GitHub Issue** (`https://github.com/OWNER/REPO/issues`).
+2. Melde das Problem verantwortungsbewusst über **GitHub Security Advisories** (`https://github.com/TikTakticus/[EXAKTER-REPO-NAME]/security/advisories/new`) oder — bei unkritischen Härtungsvorschlägen — über ein reguläres **GitHub Issue** (`https://github.com/TikTakticus/[EXAKTER-REPO-NAME]/issues`).
 3. Beschreibe nach Möglichkeit die betroffene Datei, die Reproduktionsschritte und die erwartete Auswirkung.
 
 ## 4. Unterstützte Versionen

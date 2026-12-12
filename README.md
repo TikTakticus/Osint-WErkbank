@@ -1,6 +1,6 @@
 # AEGIS-INTEL — Open-Source OSINT-, Erdbeobachtungs- & Medienforensik-Workbench
 
-**Copyright (c) 2026 `[DEIN-GITHUB-HANDLE]`** · Lizenz: [MIT](./LICENSE) · Status: **Privates, nicht-kommerzielles Hobby-, Lern- und Forschungsprojekt**
+**Copyright (c) 2026 TikTakticus** · Lizenz: [MIT](./LICENSE) · Status: **Privates, nicht-kommerzielles Hobby-, Lern- und Forschungsprojekt**
 
 > **English Notice (GitHub Summary):**
 > This repository is a private, non-commercial hobby, educational, and research web application for open-source geoinformatics (Earth Observation), local browser-based media forensics, client-side Web Crypto (AES-256-GCM), and structured analytical frameworks (NATO Admiralty STANAG 2511, ICD-203, ACH). It has **no affiliation** with any government agency, law enforcement body, or intelligence service. No real surveillance feeds or biometric person databases exist in this software. Licensed under the [MIT License](./LICENSE) ("AS IS", without warranty).
@@ -46,8 +46,8 @@ Voraussetzungen: **Node.js ≥ 20** (oder **Bun ≥ 1.1** für Tests).
 
 ```bash
 # 1. Repository klonen
-git clone https://github.com/OWNER/REPO.git
-cd REPO
+git clone https://github.com/TikTakticus/[EXAKTER-REPO-NAME].git
+cd [EXAKTER-REPO-NAME]
 
 # 2. Abhängigkeiten installieren
 npm install
@@ -104,6 +104,6 @@ Dieses Projekt nutzt bzw. verweist auf folgende offene Daten- und Kartendienste 
 
 ## 6. Rechtlicher Hinweis & Abgrenzung
 
-- **Keine behördliche Verbindung:** Dieses Projekt ist ein rein privates Hobby- und Open-Source-Lernprojekt von **`[DEIN-GITHUB-HANDLE]`**. Es besteht keinerlei Verbindung, Kooperation oder Autorisierung durch Behörden, Polizeidienststellen, Nachrichtendienste (z. B. BND, BfV, MAD, BKA, Bundespolizei, BSI) oder internationale Organisationen (NATO, Interpol).
+- **Keine behördliche Verbindung:** Dieses Projekt ist ein rein privates Hobby- und Open-Source-Lernprojekt von **TikTakticus**. Es besteht keinerlei Verbindung, Kooperation oder Autorisierung durch Behörden, Polizeidienststellen, Nachrichtendienste (z. B. BND, BfV, MAD, BKA, Bundespolizei, BSI) oder internationale Organisationen (NATO, Interpol).
 - **Keine amtliche Lagebewertung / keine Beratung:** Angezeigte Texte, Kennzahlen, KI-Hypothesen und Forensik-Indikatoren (wie ELA oder fehlende EXIF-Daten) dienen ausschließlich der Demonstration und ersetzen keine fachliche, rechtliche oder sicherheitsbehördliche Prüfung.
 - **Gewährleistungsausschluss:** Die Software wird gemäß [MIT-Lizenz](./LICENSE) **„AS IS“** ohne jegliche Gewährleistung für Richtigkeit, Vollständigkeit, Aktualität oder Eignung für einen bestimmten Zweck bereitgestellt. Jegliche missbräuchliche oder rechtswidrige Nutzung ist untersagt.

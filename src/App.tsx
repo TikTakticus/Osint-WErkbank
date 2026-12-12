@@ -163,7 +163,7 @@ export default function App() {
         <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
           <span className="text-emerald-500 font-bold">AEGIS-INTEL</span>
           <span>•</span>
-          <span className="text-slate-300 font-semibold">© 2026 [DEIN-GITHUB-HANDLE] (MIT)</span>
+          <span className="text-slate-300 font-semibold">© 2026 TikTakticus (MIT)</span>
           <span>•</span>
           <span className="text-amber-400/90">
             Privates Open-Source-Hobbyprojekt (keine Behörde)
