@@ -1,0 +1,8 @@
+{
+  "name": "AEGIS-INTEL | Geheimdienst & Lagezentrum",
+  "description": "Hochsicheres Nachrichtendienst-Lagezentrum (BND, MAD, BfV, BKA) mit KI-Echtzeit-Lageberichten, Satellitenaufklärung, weltweiten CCTV-Feeds, biometrischer Datenbank und OSINT-Social-Media-Stimmungsanalyse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
